@@ -23,6 +23,9 @@ class _AppScreenState extends State<AppScreen> {
   }
 }
 
+// Reverse animation
+
+
 // class _AppScreenState extends State<AppScreen>
 //     with SingleTickerProviderStateMixin {
 //   late final AnimationController _controller;
@@ -75,3 +78,4 @@ class _AppScreenState extends State<AppScreen> {
 //     );
 //   }
 // }
+
